@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: faturacartaocredito
+  datasource:
+    jdbcUrl: jdbc:mysql://localhost:3306/batch_fatura_cartao_credito?useUnicode=true&characterEncoding=UTF-8&useTimezone=true&serverTimezone=UTC
+    username: root
+    password: senha123
+  batch:
+    initialize-schema: always
+    jdbc:
+      initialize-schema: always
+  sql:
+    init:
+      mode: always
+
+app:
+  datasource:
+    jdbcUrl: jdbc:mysql://localhost:3306/fatura_cartao_credito?useUnicode=true&characterEncoding=UTF-8&useTimezone=true&serverTimezone=UTC
+    username: root
+    password: senha123
+
+file-path:
+  base: C:/raro/faturacartaocredito/files
+
+logging:
+  level:
+    org.springframework.jdbc: DEBUG
+    org.springframework.batch: DEBUG
+    org.springframework.transaction: DEBUG
